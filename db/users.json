@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "firstname": "Person",
+        "lastname": "Personov",
+        "email": "person@gmail.com",
+        "password": "Person2111",
+        "createdAt": "1/18/2026, 11:13:57 AM"
+    }
+]
